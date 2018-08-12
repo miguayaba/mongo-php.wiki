@@ -120,12 +120,19 @@ Instalamos el composer.json de mongo
 ````
 composer require "mongodb/mongodb=^1.0.0"
 ````
+Para finalizar habilitamos la extension mongodb en php.ini de nuestro servidor
+````
+cd /etc/php/7.0/apache2
+```` 
+Editamos el archivo php.ini
+````
+sudo nano php.ini
+````
+En la seccion de las extensiones agregar la siguiente linea
+````
+extension=mongodb.so
+````
 
-porcia
-apt install php-pear
-
-antes del phpize
-apt install php7.0-dev
 
 
 

@@ -27,7 +27,38 @@ sudo systemctl restart apache2
 ````
 sudo ufw app info "Apache Full"
 ````
-6. Verificamos que apache quedo instalado ingresando a la direccion 
+6. Instalar UnZIP para los paquetes comprimidos
+````
+sudo apt-get install unzip
+````
+7. Verificamos que apache quedo instalado ingresando a la direccion 
 ````
 http://la_ip_de_su_servidor
+````
+8. Instalamos PHP
+````
+sudo apt-get install php libapache2-mod-php php-mcrypt php-mysql
+````
+9. Si queremos modificar que cargue primero los php o los html ingresamos aqui:
+````
+sudo nano /etc/apache2/mods-enabled/dir.conf
+````
+10. Despues de DirectoryIndex colocarmos index.php
+
+11. Reiniciamos nuevamente el servidor apache
+````
+sudo systemctl restart apache2
+````
+12. Le damos permiso
+````
+sudo chmod -R 755 /var/www
+````
+
+## Instalación de MongoDB en Ubuntu 16.04
+
+hacemos las instalaciones de mongo
+
+Instalamos Composer
+````
+apt install composer
 ````
